@@ -8,7 +8,6 @@ async function consultarPokemon(event){
     const inputValue = document.getElementById("inputValue").value.trim()
 
     /* Limpa os retornos */
-    
     document.getElementById("erro").textContent = ""
     document.getElementById("identificador").textContent = ""
     document.getElementById("nome").textContent = ""
