@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Pokémon</title>
+
+        <style>
+            body{
+                background-color: darkcyan;
+                text-align: center;
+                color: aliceblue;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+            }
+
+            div{
+                margin: 4px 0px;
+            }
+
+            #imagem img{
+                max-height: 400px;
+                width: auto;
+            }
+        </style>
+    </head>
+
+    <body>
+        <h1>Pokémon</h1>
+        <hr>
+
+            <!-- Formulário -->
+            <form onsubmit="consultarPokemon(event)">
+                <div>
+                    <label for="inputValue">Nome ou ID do Pokémon:</label>
+                </div>
+                <div>
+                    <input id="inputValue" type="text" placeholder="Digite aqui">
+                </div>
+                <button type="submit">Consultar</button>
+            </form>
+
+            <!-- Retorno do input -->
+            <div id="resultadoInput"></div>
+
+            <!-- Tratamento de erros -->
+            <div id="erro"></div>
+
+            <!-- Características Pokémon -->
+            <div id="identificador"></div>
+            <div id="nome"></div>
+            <div id="habilidades"></div>
+            <div id="imagem"></div>
+
+        <!-- JavaScript -->
+        <script src="api.js"></script>
+    </body>
+</html>
